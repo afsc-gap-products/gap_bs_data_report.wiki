@@ -7,6 +7,7 @@
 * actually descriptive* alttext, etc Guidance: https://docs.google.com/document/d/1Vmzcr8pSaL-ox5bcqbnpcg6NQxvoGyCWLj4maIoVgm8/edit?usp=sharing
 * oxford commas
 * positive whole values under 10 are "ten" aka in words
+* minimize doubled parentheses (blah (blah))
 	
 ## Copy edit review
 * add a space between number and unit (e.g., "12 cm")
